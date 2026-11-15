@@ -1,4 +1,7 @@
 const videos = [
+  { url: "https://www.youtube.com/watch?v=odAhyhngRVc", title: "【脳が疲れるけど効果的！】絵は､組み立て描けば上手くなります？", channel: "" },
+  { url: "https://www.youtube.com/watch?v=jDA93wAMipE", title: "【ショート】絵が上達する為の近道とは！？", channel: "" },
+  { url: "https://www.youtube.com/watch?v=SyYDA0McD-s", title: "【中学生絵師ガチ相談】無償の依頼の線引きで困ってます…！！", channel: "" },
   { url: "https://www.youtube.com/watch?v=UemH943t4cc", title: "プロのデジタル作画環境、公開します【2026年版】", channel: "" },
   { url: "https://www.youtube.com/watch?v=eEM7hM6f7Ho", title: "【おすすめ】イラスト上達のための本 5選", channel: "" },
   { url: "https://www.youtube.com/watch?v=Ojt15uEuTiE", title: "絵が､めっちゃ上達する人の共通点とは…！？", channel: "" },
