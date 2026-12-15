@@ -1,4 +1,5 @@
 const videos = [
+  { url: "https://www.youtube.com/watch?v=wf7GwF6CyYk", title: "【上達法】初心者は､この『癖』を直してください。", channel: "" },
   { url: "https://www.youtube.com/watch?v=Ia0ts1ld3g4", title: "下手じゃない！でも､上手くもない！どうすればいい？", channel: "" },
   { url: "https://www.youtube.com/watch?v=odAhyhngRVc", title: "【脳が疲れるけど効果的！】絵は､組み立て描けば上手くなります？", channel: "" },
   { url: "https://www.youtube.com/watch?v=jDA93wAMipE", title: "【ショート】絵が上達する為の近道とは！？", channel: "" },
